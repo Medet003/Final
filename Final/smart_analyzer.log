@@ -1,0 +1,30 @@
+2025-12-07 15:57:01,452 - __main__ - INFO - Initializing DB...
+2025-12-07 15:57:01,461 - __main__ - INFO - Loading data from data/students.csv
+2025-12-07 15:57:01,478 - __main__ - INFO - Inserted student id=1 name=Ivanov I. score=78.0
+2025-12-07 15:57:01,479 - __main__ - INFO - Inserted student id=2 name=Petrov P. score=92.0
+2025-12-07 15:57:01,481 - __main__ - INFO - Inserted student id=3 name=Sidorova S. score=65.0
+2025-12-07 15:57:01,483 - __main__ - INFO - Done
+2025-12-07 16:32:58,342 - __main__ - INFO - Initializing DB...
+2025-12-07 16:32:58,353 - __main__ - INFO - Loading data from data/students.csv
+2025-12-07 16:32:58,366 - __main__ - INFO - Inserted student id=4 name=Ryspaev M. score=78.0
+2025-12-07 16:32:58,367 - __main__ - INFO - Inserted student id=5 name=Zhumabaev E. score=92.0
+2025-12-07 16:32:58,369 - __main__ - INFO - Inserted student id=6 name=Goman N. score=65.0
+2025-12-07 16:32:58,371 - __main__ - INFO - Inserted student id=7 name=Turegeldin B. score=90.0
+2025-12-07 16:32:58,373 - __main__ - INFO - Inserted student id=8 name=Petrov Y. score=84.0
+2025-12-07 16:32:58,376 - __main__ - INFO - Done
+2025-12-07 16:43:27,388 - __main__ - INFO - Initializing DB...
+2025-12-07 16:43:27,390 - __main__ - INFO - Loading data from data/students.csv
+2025-12-07 16:43:27,400 - __main__ - INFO - Inserted student id=13 name=Ryspaev M. score=78.0
+2025-12-07 16:43:27,401 - __main__ - INFO - Inserted student id=14 name=Zhumabaev E. score=92.0
+2025-12-07 16:43:27,402 - __main__ - INFO - Inserted student id=15 name=Goman N. score=65.0
+2025-12-07 16:43:27,402 - __main__ - INFO - Inserted student id=16 name=Turegeldin B. score=90.0
+2025-12-07 16:43:27,403 - __main__ - INFO - Inserted student id=17 name=Petrov Y. score=84.0
+2025-12-07 16:43:27,405 - __main__ - INFO - Done
+2025-12-07 16:49:06,222 - __main__ - INFO - Initializing DB...
+2025-12-07 16:49:06,225 - __main__ - INFO - Loading data from data/students.csv
+2025-12-07 16:49:06,242 - __main__ - INFO - Inserted student id=18 name=Ryspaev M. score=78.0
+2025-12-07 16:49:06,243 - __main__ - INFO - Inserted student id=19 name=Zhumabaev E. score=92.0
+2025-12-07 16:49:06,244 - __main__ - INFO - Inserted student id=20 name=Goman N. score=65.0
+2025-12-07 16:49:06,245 - __main__ - INFO - Inserted student id=21 name=Turegeldin B. score=90.0
+2025-12-07 16:49:06,246 - __main__ - INFO - Inserted student id=22 name=Petrov Y. score=84.0
+2025-12-07 16:49:06,250 - __main__ - INFO - Done
